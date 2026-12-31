@@ -1,0 +1,5 @@
+"use strict";var T=function(e,a){return function(){try{return a||e((a={exports:{}}).exports,a),a.exports}catch(i){throw (a=0, i)}};};var _=T(function(R,s){
+var A=require('@stdlib/constants-float16-ninf/dist'),o=require('@stdlib/constants-float16-pinf/dist'),S=require('@stdlib/math-base-assert-is-nanf/dist'),q=require('@stdlib/math-base-special-absf/dist'),E=require('@stdlib/number-float32-base-exponent/dist'),O=require('@stdlib/math-base-assert-is-negative-zerof/dist'),M=require('@stdlib/constants-float32-significand-mask/dist'),C=require('@stdlib/number-float32-base-to-word/dist'),L=32256,I=31744,N=64512,U=0,p=32768,x=8388608,K=8191,c=4095,B=1023;function P(e){var a,i,v,r,u,f,F,n,t;return S(e)?L:e===o?I:e===A?N:e===0?O(e)?p:U:(e<0?t=1:t=0,e=q(e),F=C(e),n=F&M,a=E(e),i=a+15,i>=31?t?N:I:i<=0?i<-10?t<<15:(f=1-i,r=(x|n)>>>13,u=r>>>f-1&1,v=(r&(1<<f-1)-1)!==0,v||(v=(n&K)!==0),r>>>=f,u&&(v||r&1)&&(r+=1),t<<15|r):(r=n>>>13,u=n>>>12&1,v=(n&c)!==0,u&&(v||r&1)&&(r+=1,r>B&&(i+=1,r=0,i>=31))?t?N:I:t<<15|i<<10|r))}s.exports=P
+});var d=_();module.exports=d;
+/** @license Apache-2.0 */
+//# sourceMappingURL=index.js.map
