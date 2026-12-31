@@ -4,7 +4,29 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-16)
+## Unreleased (2026-12-31)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`331d013`](https://github.com/stdlib-js/stdlib/commit/331d013be4408c73b6368d27a6e98300689f8630) - correctly round subnormals in `number/float16/base/to-word` [(#16511)](https://github.com/stdlib-js/stdlib/pull/16511)
+
+</section>
+
+<!-- /.bug-fixes -->
+
+<section class="issues">
+
+### Closed Issues
+
+This release closes the following issue:
+
+[#16510](https://github.com/stdlib-js/stdlib/issues/16510)
+
+</section>
+
+<!-- /.issues -->
 
 <section class="commits">
 
@@ -12,6 +34,7 @@
 
 <details>
 
+-   [`331d013`](https://github.com/stdlib-js/stdlib/commit/331d013be4408c73b6368d27a6e98300689f8630) - **fix:** correctly round subnormals in `number/float16/base/to-word` [(#16511)](https://github.com/stdlib-js/stdlib/pull/16511) _(by harsh-thakkar7)_
 -   [`7ae11bc`](https://github.com/stdlib-js/stdlib/commit/7ae11bca9e05607a14425d165dfed57584b880b8) - **chore:** clean-up [(#13834)](https://github.com/stdlib-js/stdlib/pull/13834) _(by Philipp Burckhardt)_
 
 </details>
@@ -24,9 +47,10 @@
 
 ### Contributors
 
-A total of 1 person contributed to this release. Thank you to this contributor:
+A total of 2 people contributed to this release. Thank you to the following contributors:
 
 -   Philipp Burckhardt
+-   harsh-thakkar7
 
 </section>
 
